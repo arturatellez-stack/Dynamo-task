@@ -1,0 +1,12 @@
+# Local virtualenv — not part of the task
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Verifier / local run outputs
+logs/
+*.ctrf.json
+ctrf.json
+reward.txt
